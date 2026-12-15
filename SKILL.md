@@ -1,10 +1,10 @@
 ---
-name: square-cards-profile-readme
+name: professional-github-profile-skill
 description: Build, restyle, extend, or debug a GitHub profile README made of animated SVG cards where every graphic is drawn from rounded squares on a contribution-graph grid — a header portrait built from a photo, a git-log about card, stack tiles, stats towers, a language grid, a streak calendar, project cards, link buttons and a footer. Use when someone wants an animated or hand-built profile README, a square/contribution-graph visual identity, self-hosted SVG cards with light and dark variants, a daily GitHub Action that refreshes stats, or asks to add a card, change the palette, swap the portrait, or fix a card in an existing stack built with this system.
 license: MIT
 ---
 
-# Square-cards profile README
+# Professional GitHub profile skill
 
 A no-framework Node.js system that renders a GitHub profile README as a stack of
 animated SVG cards. Every number, logo and photo is drawn with rounded squares.

@@ -5,8 +5,8 @@ the user says "push to github" / "verify and push".
 
 ---
 
-Audit and ship the square-cards profile README following the
-`square-cards-profile-readme` skill (read `SKILL.md`,
+Audit and ship the Professional GitHub profile skill following the
+`professional-github-profile-skill` skill (read `SKILL.md`,
 `references/svg-constraints.md`, `references/troubleshooting.md`,
 `references/architecture.md`).
 

@@ -1,4 +1,4 @@
-# square-cards-profile-readme
+# professional-github-profile-skill
 
 An agent skill for building a GitHub profile README as a stack of animated SVG
 cards where **everything is made of squares** — a contribution-graph aesthetic
@@ -21,7 +21,7 @@ git log --graph --oneline       ← your recent work as commits
 ## What's in this folder
 
 ```
-square-cards-profile-readme/
+professional-github-profile-skill/
 ├── SKILL.md                 the skill itself — frontmatter + instructions
 ├── README.md                this file
 ├── LICENSE                  MIT
@@ -67,7 +67,7 @@ folder and have it read `SKILL.md`. If your agent uses a skills directory, copy
 the folder into it:
 
 ```
-<agent-skills-dir>/square-cards-profile-readme/
+<agent-skills-dir>/professional-github-profile-skill/
 ```
 
 The agent needs `SKILL.md`; the `references/` and `prompts/` folders are read on

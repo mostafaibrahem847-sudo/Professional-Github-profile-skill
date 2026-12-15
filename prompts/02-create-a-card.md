@@ -5,8 +5,8 @@ learning", "guestbook", "now page", "timeline").
 
 ---
 
-Add a new card to the existing square-cards profile README following the
-`square-cards-profile-readme` skill (read `SKILL.md`,
+Add a new card to the existing Professional GitHub profile skill following the
+`professional-github-profile-skill` skill (read `SKILL.md`,
 `references/card-specs.md`, `references/design-tokens.md`,
 `references/motion-system.md`, `references/svg-constraints.md`).
 

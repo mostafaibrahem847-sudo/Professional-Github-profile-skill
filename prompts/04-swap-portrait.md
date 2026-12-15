@@ -5,8 +5,8 @@ the existing one.
 
 ---
 
-Replace the portrait used by the header card of the square-cards profile README,
-following the `square-cards-profile-readme` skill (read `SKILL.md`,
+Replace the portrait used by the header card of the Professional GitHub profile skill,
+following the `professional-github-profile-skill` skill (read `SKILL.md`,
 `references/portrait-grid.md`, `references/design-tokens.md`).
 
 **New photo**: {{path or attached file}}

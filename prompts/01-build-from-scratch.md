@@ -6,7 +6,7 @@ rebuilt in this style.
 ---
 
 You are building a GitHub profile README as a stack of animated SVG cards made
-of squares, following the `square-cards-profile-readme` skill (read `SKILL.md`
+of squares, following the `professional-github-profile-skill` skill (read `SKILL.md`
 and every file in `references/` before writing code).
 
 **Profile**: {{github_username}}

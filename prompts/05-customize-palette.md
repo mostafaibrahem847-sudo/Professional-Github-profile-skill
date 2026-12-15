@@ -5,8 +5,8 @@ palette: …").
 
 ---
 
-Re-theme the square-cards profile README following the
-`square-cards-profile-readme` skill (read `SKILL.md`,
+Re-theme the Professional GitHub profile skill following the
+`professional-github-profile-skill` skill (read `SKILL.md`,
 `references/design-tokens.md`, `references/portrait-grid.md`,
 `references/motion-system.md`).
 

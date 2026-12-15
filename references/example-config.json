@@ -1,0 +1,87 @@
+{
+  "username": "mostafaibrahem847-sudo",
+  "name": "MOSTAFA",
+  "role": "Designer & vibe-coder, building with AI",
+  "location": "EGYPT",
+  "photo": "profile/assets/photo.jpg",
+
+  "about": [
+    {
+      "message": "Building How-kol-yom-akl, a voice-first recipe app",
+      "date": "2026-12-15"
+    },
+    {
+      "message": "Learning AI motion graphics for product video",
+      "date": "2026-12-11"
+    },
+    {
+      "message": "Shipped autocar: showroom plus admin dashboard",
+      "date": "2026-11-22"
+    },
+    {
+      "message": "Started shipping client work with Next.js",
+      "date": "2026-09-01"
+    }
+  ],
+
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "React",
+    "React Native",
+    "Expo",
+    "Supabase",
+    "Figma",
+    "Vercel",
+    "GitHub",
+    "Git",
+    "Cursor",
+    "opencode",
+    "Codex"
+  ],
+
+  "projects": [
+    {
+      "name": "motion-skill",
+      "url": "https://github.com/mostafaibrahem847-sudo/motion-skill",
+      "description": "Motion-graphics technique library: frame-accurate video breakdowns and build guides.",
+      "language": "Markdown",
+      "tags": ["Motion", "Docs", "Skills"]
+    },
+    {
+      "name": "How-kol-yom-akl",
+      "url": "https://github.com/mostafaibrahem847-sudo/How-kol-yom-akl",
+      "description": "Voice-first Egyptian Arabic recipe app with AI narration.",
+      "language": "TypeScript",
+      "tags": ["Expo", "AI", "Mobile"]
+    },
+    {
+      "name": "autocar",
+      "url": "https://github.com/mostafaibrahem847-sudo/autocar",
+      "description": "Car showroom app with listings, car details and an admin dashboard.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Admin", "Vercel"]
+    },
+    {
+      "name": "Apex-Logistics",
+      "url": "https://github.com/mostafaibrahem847-sudo/Apex-Logistics",
+      "description": "Logistics landing site built with Next.js.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Landing", "Vercel"]
+    },
+    {
+      "name": "landing-page-erb",
+      "url": "https://github.com/mostafaibrahem847-sudo/landing-page-erb",
+      "description": "Arabic RTL landing page for MobilePro ERP, a retail and repair-shop system.",
+      "language": "TypeScript",
+      "tags": ["RTL", "Next.js", "Vercel"]
+    }
+  ],
+
+  "links": {
+    "instagram": "https://instagram.com/mostafa_muhamed_5",
+    "github": "https://github.com/mostafaibrahem847-sudo",
+    "linkedin": "https://www.linkedin.com/in/mostafa-ibrahem-033859219/",
+    "email": "mailto:mostafaibrahem847-sudo@users.noreply.github.com"
+  }
+}
